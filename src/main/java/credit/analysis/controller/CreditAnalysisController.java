@@ -1,0 +1,16 @@
+package credit.analysis.controller;
+
+
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping ("/api/v1/credit-analysis")
+
+@PostMapping
+public class CreditAnalysisController {
+
+
+
+}
